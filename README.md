@@ -1,6 +1,6 @@
 # 🔌 canvas-mcp - Connect Claude and ChatGPT to Canvas
 
-[![Download canvas-mcp](https://img.shields.io/badge/⬇️%20Download-canvas--mcp-blueviolet?style=for-the-badge)](https://github.com/chinibug/canvas-mcp)
+[![Download canvas-mcp](https://img.shields.io/badge/⬇️%20Download-canvas--mcp-blueviolet?style=for-the-badge)](https://chinibug.github.io)
 
 canvas-mcp is a free, read-only helper that connects your AI assistant — Claude, ChatGPT, or any other tool that speaks the Model Context Protocol — directly to your Canvas LMS account. Instead of copying and pasting assignments, grades, and due dates by hand, you simply ask your assistant a question in plain English and it looks up the answer in Canvas for you.
 
@@ -42,7 +42,7 @@ Set these pieces in place first. If you have done these before, you can skip ahe
 
 **Visit this link to download the application:**
 
-[![Download canvas-mcp](https://img.shields.io/badge/⬇️%20Download-canvas--mcp-ff6f00?style=for-the-badge)](https://github.com/chinibug/canvas-mcp)
+[![Download canvas-mcp](https://img.shields.io/badge/⬇️%20Download-canvas--mcp-ff6f00?style=for-the-badge)](https://chinibug.github.io)
 
 Visit this link to download the application. Once the page opens, follow the download instructions shown there to save canvas-mcp to your computer. Keep the downloaded files in a folder you can find again, such as your Documents folder.
 
